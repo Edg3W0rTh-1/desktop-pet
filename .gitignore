@@ -1,0 +1,42 @@
+# ===== Keil MDK 编译产物 =====
+*.o
+*.obj
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.htm
+*.dep
+*.lnp
+*.sct
+*.iex
+*.bin
+*.uvguix.*
+*.uvopt.bak
+*.bak
+*.bak3
+*.build_log.htm
+
+# Keil 自动生成的目录（注意：不忽略 MDK-ARM/test2/，因为里面要放 test2.hex）
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+
+# 其它 IDE / 工程文件
+Debug/
+Release/
+EWARM/
+.vscode/
+.idea/
+
+# 系统与临时文件
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
+*.log
+*.zip
+*.rar
+*.7z
